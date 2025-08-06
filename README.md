@@ -1,0 +1,2 @@
+# Continuous-Time-Convolution-Program-with-User-Selectable-
+This MATLAB program performs continuous-time convolution of two user-selectable signals. Users can choose standard signals like sine, exponential, or draw custom signals using the cursor. The code visualizes the convolution process and plots both the input and resulting signals. Ideal for learning and simulation of continuous-time systems.
